@@ -1,0 +1,10 @@
+{
+  "name": "LifeOS - Debug",
+  "description": "Compagnon quotidien tout-en-un : repas \u0026 macros, budget \u0026 épargne, musculation, planning hebdomadaire, portefeuille sécurisé par PIN et suivi d\u0027animés.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
